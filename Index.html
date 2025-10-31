@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRACKSHASH MOD - Hacker Access Portal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', monospace;
+            background: #0a0a0a;
+            color: #00ff00;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Matrix Rain Background */
+        .matrix-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: linear-gradient(45deg, #000 25%, transparent 25%), 
+                        linear-gradient(-45deg, #000 25%, transparent 25%), 
+                        linear-gradient(45deg, transparent 75%, #000 75%), 
+                        linear-gradient(-45deg, transparent 75%, #000 75%);
+            background-size: 20px 20px;
+            animation: matrix 20s linear infinite;
+            opacity: 0.1;
+        }
+
+        @keyframes matrix {
+            0% { background-position: 0 0, 0 0, 10px 10px, 10px 10px; }
+            100% { background-position: 20px 20px, -20px 20px, 30px 30px, -10px 30px; }
+        }
+
+        /* Header */
+        .header {
+            padding: 20px 0;
+            text-align: center;
+            background: linear-gradient(135deg, #000 0%, #1a1a1a 100%);
+            border-bottom: 2px solid #00ff00;
+            box-shadow: 0 5px 15px rgba(0, 255, 0, 0.3);
+        }
+
+        .logo {
+            font-size: 2.5em;
+            font-weight: bold;
+            text-shadow: 0 0 20px #00ff00;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            color: #00cccc;
+            text-shadow: 0 0 10px #00cccc;
+        }
+
+        /* Navigation */
+        .nav {
+            background: rgba(0, 0, 0, 0.9);
+            padding: 15px 0;
+            text-align: center;
+            border-bottom: 1px solid #333;
+        }
+
+        .nav a {
+            color: #00ff00;
+            text-decoration: none;
+            margin: 0 20px;
+            padding: 10px 20px;
+            border: 1px solid #00ff00;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .nav a:hover {
+            background: #00ff00;
+            color: #000;
+            box-shadow: 0 0 20px #00ff00;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Section Styling */
+        .section {
+            margin: 40px 0;
+            padding: 30px;
+            background: rgba(0, 0, 0, 0.8);
+            border: 1px solid #00ff00;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 255, 0, 0.2);
+        }
+
+        .section h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+            text-align: center;
+            text-shadow: 0 0 15px #00ff00;
+            border-bottom: 2px solid #00ff00;
+            padding-bottom: 10px;
+        }
+
+        /* Community Links */
+        .community-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .community-card {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+            padding: 20px;
+            border: 1px solid #00cccc;
+            border-radius: 10px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .community-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 255, 0, 0.3);
+            border-color: #00ff00;
+        }
+
+        .community-card h3 {
+            color: #00cccc;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .community-card a {
+            color: #00ff00;
+            text-decoration: none;
+            display: inline-block;
+            padding: 10px 20px;
+            border: 1px solid #00ff00;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .community-card a:hover {
+            background: #00ff00;
+            color: #000;
+        }
+
+        /* Video Grid */
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .video-card {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+            padding: 20px;
+            border: 1px solid #ff6600;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .video-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(255, 102, 0, 0.3);
+            border-color: #ff6600;
+        }
+
+        .video-card h3 {
+            color: #ff6600;
+            margin-bottom: 15px;
+            font-size: 1.1em;
+            line-height: 1.4;
+        }
+
+        .video-card a {
+            color: #00ff00;
+            text-decoration: none;
+            display: inline-block;
+            padding: 8px 15px;
+            border: 1px solid #00ff00;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            font-size: 0.9em;
+        }
+
+        .video-card a:hover {
+            background: #00ff00;
+            color: #000;
+        }
+
+        /* Terminal Effect */
+        .terminal {
+            background: #000;
+            color: #00ff00;
+            padding: 20px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            margin: 20px 0;
+            border: 1px solid #00ff00;
+        }
+
+        .terminal::before {
+            content: "root@crackshash:~$ ";
+            color: #00cccc;
+        }
+
+        /* Glitch Effect */
+        .glitch {
+            animation: glitch 2s infinite;
+        }
+
+        @keyframes glitch {
+            0%, 100% { transform: translateX(0); }
+            10% { transform: translateX(-2px); }
+            20% { transform: translateX(2px); }
+            30% { transform: translateX(-2px); }
+            40% { transform: translateX(2px); }
+            50% { transform: translateX(-2px); }
+            60% { transform: translateX(2px); }
+            70% { transform: translateX(-2px); }
+            80% { transform: translateX(2px); }
+            90% { transform: translateX(-2px); }
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(0, 0, 0, 0.9);
+            border-top: 2px solid #00ff00;
+            margin-top: 50px;
+        }
+
+        .footer p {
+            color: #00cccc;
+            text-shadow: 0 0 10px #00cccc;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .logo {
+                font-size: 2em;
+            }
+
+            .nav a {
+                display: block;
+                margin: 10px 0;
+            }
+
+            .video-grid, .community-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #000;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #00ff00;
+            border-radius: 6px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #00cccc;
+        }
+    </style>
+</head>
+<body>
+    <div class="matrix-bg"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo glitch">⚡ CRACKSHASH MOD ⚡</div>
+        <div class="subtitle">HACKER ACCESS PORTAL</div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <a href="#community">Community</a>
+        <a href="#tutorials">Tutorials</a>
+        <a href="#tools">Tools</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+        <!-- Welcome Section -->
+        <section class="section">
+            <div class="terminal">
+                Welcome to the CRACKSHASH MOD Hacker Portal. Access granted. Initializing secure connection...
+            </div>
+            <p style="text-align: center; font-size: 1.1em; margin-top: 20px;">
+                Join the elite community of ethical hackers, cybersecurity enthusiasts, and technology explorers. 
+                Learn advanced techniques, tools, and methodologies for educational purposes only.
+            </p>
+        </section>
+
+        <!-- Community Section -->
+        <section class="section" id="community">
+            <h2>🌐 JOIN OUR COMMUNITY</h2>
+            <div class="community-grid">
+                <div class="community-card">
+                    <h3>📱 Telegram</h3>
+                    <p>Join our exclusive Telegram group for real-time discussions and updates</p>
+                    <a href="https://t.me/+DPBcC9IxH3NiNTFl" target="_blank">Join Telegram</a>
+                </div>
+
+                <div class="community-card">
+                    <h3>🎥 YouTube</h3>
+                    <p>Subscribe to our channel for latest hacking tutorials and cybersecurity content</p>
+                    <a href="https://youtube.com/@crackshash_mod?si=ZUnLjiIj6aOzFUKU" target="_blank">Subscribe Now</a>
+                </div>
+
+                <div class="community-card">
+                    <h3>💬 WhatsApp</h3>
+                    <p>Get instant updates and connect with fellow hackers on WhatsApp</p>
+                    <a href="https://whatsapp.com/channel/0029VbBNOHq90x33guuK522r" target="_blank">Join WhatsApp</a>
+                </div>
+
+                <div class="community-card">
+                    <h3>🐦 X (Twitter)</h3>
+                    <p>Follow us on X for quick tips, news, and cybersecurity insights</p>
+                    <a href="https://x.com/heroicedithubb?s=21" target="_blank">Follow on X</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Important Videos Section -->
+        <section class="section" id="tutorials">
+            <h2>🎯 FEATURED TUTORIALS</h2>
+            <div class="video-grid">
+                <div class="video-card">
+                    <h3>IDM Activation Lifetime FREE 2025 | Permanent Serial Key Solution</h3>
+                    <a href="https://youtu.be/0ueK-eviRFQ" target="_blank">Watch Tutorial</a>
+                </div>
+
+                <div class="video-card">
+                    <h3>How Hackers Find You From a Single Photo | Hidden Data Explained 🔍💻</h3>
+                    <a href="https://youtu.be/D1gDNd9C13g" target="_blank">Watch Tutorial</a>
+                </div>
+
+                <div class="video-card">
+                    <h3>How to Find Anyone Online Using Just a Username | OSINT Techniques</h3>
+                    <a href="https://youtu.be/ZVyUzsZnmfQ" target="_blank">Watch Tutorial</a>
+                </div>
+
+                <div class="video-card">
+                    <h3>Evil Twin Attack Explained: How Hackers Steal Your Wi-Fi Data!</h3>
+                    <a href="https://youtu.be/eU1p7SbM4R0" target="_blank">Watch Tutorial</a>
+                </div>
+
+                <div class="video-card">
+                    <h3>⚡ CRACKSHASH MOD — HACKER ACCESS PORTAL</h3>
+                    <a href="https://youtu.be/MClu_OfQF4s" target="_blank">Watch Tutorial</a>
+                </div>
+
+                <div class="video-card">
+                    <h3>Make Your Own AI-Powered Website Tool Using ChatGPT</h3>
+                    <a href="https://youtu.be/wdiqNSMeA-c" target="_blank">Watch Tutorial</a>
+                </div>
+
+                <div class="video-card">
+                    <h3>🔑 How to Crack Passwords Using Tools | Ethical Hacking Tutorial</h3>
+                    <a href="https://youtu.be/a7cq0I5PclY" target="_blank">Watch Tutorial</a>
+                </div>
+
+                <div class="video-card">
+                    <h3>🚀 Burp Suite Setup & Configuration | Beginner to Pro</h3>
+                    <a href="https://youtu.be/GQQttEZKxtE" target="_blank">Watch Tutorial</a>
+                </div>
+
+                <div class="video-card">
+                    <h3>Windows Defender Bypass 2025 🔐 | Ethical Hacking Awareness</h3>
+                    <a href="https://youtu.be/t57DaMK5DQk" target="_blank">Watch Tutorial</a>
+                </div>
+
+                <div class="video-card">
+                    <h3>Understanding Buffer Overflow Vulnerabilities in Website Security</h3>
+                    <a href="https://youtu.be/wsJvAoC-hWQ" target="_blank">Watch Tutorial</a>
+                </div>
+
+                <div class="video-card">
+                    <h3>USB Hacking Techniques Explained 🔐 | Ethical Hacking with Pendrive</h3>
+                    <a href="https://youtu.be/aGZFRGYCXKs" target="_blank">Watch Tutorial</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Disclaimer Section -->
+        <section class="section">
+            <h2>⚠️ DISCLAIMER</h2>
+            <div class="terminal">
+                ATTENTION: All content provided is for educational purposes only. Use responsibly and ethically.
+            </div>
+            <p style="text-align: center; color: #ff6600; margin-top: 20px;">
+                All tutorials and tools demonstrated are intended for cybersecurity education and awareness. 
+                Users are responsible for complying with local laws and regulations. 
+                Unauthorized access to systems is illegal and strictly discouraged.
+            </p>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 CRACKSHASH MOD - Hacker Access Portal | Educational Content Only</p>
+        <p style="margin-top: 10px;">Stay Ethical, Stay Secure 🛡️</p>
+    </footer>
+
+    <script>
+        // Add some interactive effects
+        document.addEventListener('DOMContentLoaded', function() {
+            // Random glitch effect on logo
+            const logo = document.querySelector('.logo');
+            setInterval(() => {
+                if (Math.random() < 0.1) {
+                    logo.classList.add('glitch');
+                    setTimeout(() => {
+                        logo.classList.remove('glitch');
+                    }, 500);
+                }
+            }, 3000);
+
+            // Terminal typing effect
+            const terminal = document.querySelector('.terminal');
+            const originalText = terminal.textContent;
+            terminal.textContent = '';
+
+            let i = 0;
+            const typeWriter = () => {
+                if (i < originalText.length) {
+                    terminal.textContent += originalText.charAt(i);
+                    i++;
+                    setTimeout(typeWriter, 50);
+                }
+            };
+
+            setTimeout(typeWriter, 1000);
+        });
+    </script>
+</body>
+</html>
